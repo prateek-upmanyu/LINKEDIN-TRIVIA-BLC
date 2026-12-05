@@ -13,3 +13,4 @@
 2026-11-24 13:05:38 | Trivia #53 | SOURCE: Gong Labs (Analysis of 90,000+ Calls) | Buffer ID: 6b058b97661c8546d4f53cc2
 2026-11-28 13:05:39 | Trivia #61 | SOURCE: RAIN Group Center for Sales Research | Buffer ID: 6b0ad199b793a21e71e55971
 2026-12-01 13:05:38 | Trivia #68 | SOURCE: Corporate Visions B2B Buyer Psychology Benchmark | Buffer ID: 6b0ec6173501cd6e7b9d82eb
+2026-12-05 13:05:41 | Trivia #76 | SOURCE: Vidyard & HubSpot B2B Sales Benchmark | Buffer ID: 6b140c1bb72dcf877c31d2bd
