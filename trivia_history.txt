@@ -15,3 +15,4 @@
 2026-12-01 13:05:38 | Trivia #68 | SOURCE: Corporate Visions B2B Buyer Psychology Benchmark | Buffer ID: 6b0ec6173501cd6e7b9d82eb
 2026-12-05 13:05:41 | Trivia #76 | SOURCE: Vidyard & HubSpot B2B Sales Benchmark | Buffer ID: 6b140c1bb72dcf877c31d2bd
 2026-12-08 13:05:40 | Trivia #84 | SOURCE: Gong Labs (Discovery to Demo Transition Study) | Buffer ID: 6b180099a92cff667d687c06
+2026-12-12 13:05:38 | Trivia #94 | SOURCE: Gartner Future of Sales Benchmark | Buffer ID: 6b1d4697669944ad5fd50862
